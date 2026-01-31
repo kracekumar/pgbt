@@ -1,0 +1,30 @@
+# Binaries
+pgbt
+*.exe
+*.out
+*.test
+*.a
+
+# Build output
+/bin/
+/dist/
+
+# Go workspace
+/go.work
+/go.work.sum
+
+# Go build/cache artifacts
+**/*.coverprofile
+**/*.cover
+
+# Logs
+*.log
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# Temporary files
+*.tmp
+*.swp
